@@ -1,0 +1,342 @@
+/*responsividade < 480px*/
+@media (max-width: 480px){
+    nav{
+        .list-port{
+            display: none;
+        }
+        .list-port-resp{
+            display: block;       
+           }
+    }
+
+    .main-box{
+        background-position: 0%;
+        background-image: none;
+        margin: 0px;
+    }
+    main{
+        .topo-do-site .img-topo-site img{
+            display: none;
+            
+        }
+        .topo-do-site {
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .topo-do-site h1{
+            color: #ffffff;
+            text-align: center;
+            font-size: 30px;
+            line-height:40px;
+        }
+        .topo-do-site .txt-topo-site p{
+            color: #ffffff;
+            font-size: 10px;
+       
+    }
+    }
+
+    .sobre-mim{
+        flex-direction: column;
+        text-align: center;
+
+       .img-sobre{
+        margin-left:20%;
+        margin-bottom: 50px;
+        align-items: center;
+        justify-content: center;
+       }
+       h2{
+        font-size: 3rem;
+       }
+       p{
+        font-size: 1rem;
+       }
+    }
+    .project{
+
+        .card-project{
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        justify-content:space-between;
+        }
+        .wrapper-cards{
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .card-p{
+            flex-direction: column;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        h2{
+            font-size: 3rem;
+        }
+    }
+    .dropdown-menu{
+        .boxlist{
+            background-color: black;
+        }
+        a{
+        text-decoration: none;
+        color: white;
+        }
+    }
+}
+
+/*responsividade 481px - 767px */
+@media (max-width: 767px){
+    nav{
+        .list-port{
+            display: none;
+        }
+        .list-port-resp{
+            display: block;       
+           }
+    }
+
+    .main-box{
+        background-position: 0%;
+        background-image: none;
+        margin: 0px;
+    }
+    main{
+        .topo-do-site .img-topo-site img{
+            display: none;
+            
+        }
+        .topo-do-site {
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .topo-do-site h1{
+            color: #ffffff;
+            text-align: center;
+            font-size: 30px;
+            line-height:40px;
+        }
+        .topo-do-site .txt-topo-site p{
+            color: #ffffff;
+            font-size: 10px;
+       
+    }
+    }
+
+    .sobre-mim{
+        flex-direction: column;
+        text-align: center;
+
+       .img-sobre{
+        margin-left:20%;
+        margin-bottom: 50px;
+        align-items: center;
+        justify-content: center;
+       }
+       h2{
+        font-size: 3rem;
+       }
+       p{
+        font-size: 1rem;
+       }
+    }
+    .project{
+
+        .card-project{
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        justify-content:space-between;
+        }
+        .wrapper-cards{
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .card-p{
+            flex-direction: column;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        h2{
+            font-size: 3rem;
+        }
+    }
+    .dropdown-menu{
+        .boxlist{
+            background-color: black;
+        }
+        a{
+        text-decoration: none;
+        color: white;
+        }
+    }
+}
+
+/*responsividade 768px - 1024px */
+@media (max-width: 1024px){
+    nav{
+        .list-port{
+            display: none;
+        }
+        .list-port-resp{
+            display: block;       
+           }
+    }
+
+    .main-box{
+        background-position: 0%;
+        background-image: none;
+        margin: 0px;
+    }
+    main{
+        .topo-do-site .img-topo-site img{
+            display: none;
+            
+        }
+        .topo-do-site {
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .topo-do-site h1{
+            color: #ffffff;
+            text-align: center;
+            font-size: 30px;
+            line-height:40px;
+        }
+        .topo-do-site .txt-topo-site p{
+            color: #ffffff;
+            font-size: 10px;
+       
+    }
+    }
+
+    .sobre-mim{
+        flex-direction: column;
+        text-align: center;
+
+       .img-sobre{
+        margin-left:20%;
+        margin-bottom: 50px;
+        align-items: center;
+        justify-content: center;
+       }
+       h2{
+        font-size: 3rem;
+       }
+       p{
+        font-size: 1rem;
+       }
+    }
+    .project{
+
+        .card-project{
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        justify-content:space-between;
+        }
+        .wrapper-cards{
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .card-p{
+            flex-direction: column;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        h2{
+            font-size: 3rem;
+        }
+    }
+    .dropdown-menu{
+        .boxlist{
+            background-color: black;
+        }
+        a{
+        text-decoration: none;
+        color: white;
+        }
+    }
+}
+
+/*responsividade 1025px - 1440px */
+@media (max-width: 1440px){
+    nav{
+      
+    }
+
+    .main-box{
+        background-position: 0%;
+        background-image: none;
+        margin: 0px;
+    }
+    main{
+        .topo-do-site {
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .topo-do-site h1{
+            color: #ffffff;
+            text-align: center;
+            font-size: 30px;
+            line-height:40px;
+        }
+        .topo-do-site .txt-topo-site p{
+            color: #ffffff;
+            font-size: 10px;
+       
+    }
+    }
+
+    .sobre-mim{
+        flex-direction: column;
+        text-align: center;
+
+       .img-sobre{
+        margin-left:20%;
+        margin-bottom: 50px;
+        align-items: center;
+        justify-content: center;
+       }
+       h2{
+        font-size: 3rem;
+       }
+       p{
+        font-size: 1rem;
+       }
+    }
+    .project{
+
+      
+
+        h2{
+            font-size: 3rem;
+        }
+    }
+    .dropdown-menu{
+        .boxlist{
+            background-color: black;
+        }
+        a{
+        text-decoration: none;
+        color: white;
+        }
+    }
+}
