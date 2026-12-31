@@ -47,7 +47,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 .hero-photo{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--border);display:block}
 .status{display:inline-flex;align-items:center;gap:9px;margin-top:26px;padding:7px 14px;border:1px solid var(--border);border-radius:999px;font-size:14px;font-weight:500;color:var(--text)}
 .status-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none}
-.hero h1{font-size:clamp(44px,7vw,76px);letter-spacing:-.02em;line-height:1.02;font-weight:800;margin-top:20px}
+.hero h1{font-size:clamp(44px,7vw,76px);letter-spacing:-.02em;line-height:1.15;padding-bottom:.12em;font-weight:800;margin-top:20px}
 .hero-role{font-size:clamp(19px,2.6vw,24px);font-weight:600;color:var(--amber);margin-top:10px;line-height:1.35}
 .hero-text{max-width:620px;color:var(--muted);font-size:17px;margin-top:16px}
 .hero-text strong{color:var(--text)}
