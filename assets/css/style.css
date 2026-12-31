@@ -251,3 +251,4 @@ a{text-decoration:none}
 .project-card .tl.l{top:20px;bottom:20px;left:0;width:2px;transform:scaleY(0);transform-origin:bottom;transition-delay:1.2s}
 .project-card:hover .tl{transform:scale(1)}
 .project-card:not(:hover) .tl{transition-delay:0s}
+.project-card .tags li{background:transparent;color:var(--amber);border:1px solid var(--amber)}
