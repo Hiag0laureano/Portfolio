@@ -243,3 +243,11 @@ a{text-decoration:none}
 .project-card svg.trace{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .project-card svg.trace rect{fill:none;stroke:var(--amber);stroke-width:1.5;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.4s ease}
 .project-card:hover svg.trace rect{stroke-dashoffset:0}
+.project-card svg.trace{display:none}
+.project-card .tl{position:absolute;background:var(--amber);transition:transform .45s ease;pointer-events:none}
+.project-card .tl.t{top:0;left:20px;right:20px;height:2px;transform:scaleX(0);transform-origin:left}
+.project-card .tl.r{top:20px;bottom:20px;right:0;width:2px;transform:scaleY(0);transform-origin:top;transition-delay:.4s}
+.project-card .tl.b{bottom:0;left:20px;right:20px;height:2px;transform:scaleX(0);transform-origin:right;transition-delay:.8s}
+.project-card .tl.l{top:20px;bottom:20px;left:0;width:2px;transform:scaleY(0);transform-origin:bottom;transition-delay:1.2s}
+.project-card:hover .tl{transform:scale(1)}
+.project-card:not(:hover) .tl{transition-delay:0s}
