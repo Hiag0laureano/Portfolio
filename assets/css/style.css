@@ -213,3 +213,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 .case .project-links a{border:1px solid rgba(245,184,76,.5);color:var(--amber);padding:10px 18px;border-radius:999px;text-decoration:none}
 
 .card-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:16px;border:1px solid rgba(255,255,255,.08)}
+
+/* Navbar integrada ao hero */
+.site-header{position:absolute;top:0;left:0;right:0;background:transparent;border-bottom:none;backdrop-filter:none}
+.header-inner{min-height:76px}
+.main-nav{margin-left:auto}
+.main-nav a:first-child{color:var(--amber)}
+.nav-cta{margin-left:28px;background:var(--amber);color:#14100a;font-weight:600;font-size:14px;padding:10px 20px;border-radius:999px;text-decoration:none}
+.hero{padding-top:150px}
+.case{padding-top:120px}
+@media(max-width:860px){.nav-cta{display:none}}
