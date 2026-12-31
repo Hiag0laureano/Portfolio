@@ -252,3 +252,11 @@ a{text-decoration:none}
 .project-card:hover .tl{transform:scale(1)}
 .project-card:not(:hover) .tl{transition-delay:0s}
 .project-card .tags li{background:transparent;color:var(--amber);border:1px solid var(--amber)}
+.project-card:hover .tl.t{transition-delay:0s}
+.project-card:hover .tl.r{transition-delay:.45s}
+.project-card:hover .tl.b{transition-delay:.9s}
+.project-card:hover .tl.l{transition-delay:1.35s}
+.project-card:hover .tl{transform:none}
+.project-card .tl{transition:none}
+.project-card:hover .tl.t,.project-card:hover .tl.b{transform:scaleX(0)}
+.project-card:hover .tl.r,.project-card:hover .tl.l{transform:scaleY(0)}

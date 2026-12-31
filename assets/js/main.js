@@ -92,3 +92,17 @@
     document.querySelectorAll("section").forEach(function(sec){ io.observe(sec); });
   }
 })();
+
+// Borda dos cards desenhando lado a lado no hover
+document.querySelectorAll('.project-card').forEach(function(card){
+  var lines=card.querySelectorAll('.tl'); var anims=[];
+  card.addEventListener('mouseenter',function(){
+    anims=Array.from(lines).map(function(el,i){
+      var vertical=el.classList.contains('r')||el.classList.contains('l');
+      return el.animate(
+        [{transform:vertical?'scaleY(0)':'scaleX(0)'},{transform:vertical?'scaleY(1)':'scaleX(1)'}],
+        {duration:450,delay:i*450,easing:'ease',fill:'forwards'});
+    });
+  });
+  card.addEventListener('mouseleave',function(){anims.forEach(function(a){a.cancel();});});
+});
