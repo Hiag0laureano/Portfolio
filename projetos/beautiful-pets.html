@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beautiful Pets — Hiago Laureano</title>
+<meta name="description" content="Sistema de agendamento para banho e tosa, com confirmação por e-mail e painel do dono.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="../index.html">hiago<span class="logo-dot">.</span>laureano</a>
+<nav class="main-nav"><a href="../index.html#projetos">Projetos</a><a href="../index.html#contato">Contato</a></nav>
+</div></header>
+<main class="container section">
+<p><a href="../index.html#projetos">← Voltar aos projetos</a></p>
+<h1>Beautiful Pets</h1>
+<p class="hero-text">Sistema de agendamento para banho e tosa, com confirmação por e-mail e painel do dono.</p>
+<img src="../assets/img/beautiful-pets.jpg" alt="Tela inicial do site Beautiful Pets" style="width:100%;border-radius:12px;margin:24px 0">
+<h2>O problema</h2><p>Uma loja de banho e tosa recebia agendamentos só pelo WhatsApp, sem controle de horários, preços por porte ou registro dos clientes e pets.</p>
+<h2>O que foi construído</h2><p>Site multipágina com agendamento online por serviço, porte, data e horário, preço calculado na hora, login de cliente com vários pets, reagendamento e cancelamento com regra de antecedência, painel administrativo do dono com agenda do dia, faturamento e lembretes, e e-mails automáticos de confirmação para cliente e dono.</p>
+<h2>Tecnologias</h2><ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Supabase</li><li>Netlify</li></ul>
+<h2>Decisões e aprendizados</h2><p>Agendamento sem conta com resgate posterior por e-mail ou código, para não perder cliente que não quer se cadastrar. Toda a operação roda em planos gratuitos, sem custo para a loja nesta fase.</p>
+<p class="project-links"><a href="https://beautifulpets.netlify.app" target="_blank" rel="noopener">Site no ar</a> <a href="https://github.com/Hiag0laureano/beautiful-pets" target="_blank" rel="noopener">Código</a></p>
+</main>
+<footer class="container"><p>© <span id="year"></span> Hiago Laureano — São Paulo, SP</p></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de agendamento para salão de beleza — Hiago Laureano</title>
+<meta name="description" content="API REST em Java e Spring Boot com autenticação JWT, PostgreSQL, Docker e front-end em Next.js.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="../index.html">hiago<span class="logo-dot">.</span>laureano</a>
+<nav class="main-nav"><a href="../index.html#projetos">Projetos</a><a href="../index.html#contato">Contato</a></nav>
+</div></header>
+<main class="container section">
+<p><a href="../index.html#projetos">← Voltar aos projetos</a></p>
+<h1>Sistema de agendamento para salão de beleza</h1>
+<p class="hero-text">API REST em Java e Spring Boot com autenticação JWT, PostgreSQL, Docker e front-end em Next.js.</p>
+
+<h2>O problema</h2><p>Estudar back-end de verdade exige um problema com regras: agenda, profissionais, serviços, disponibilidade e bloqueios, com usuários autenticados.</p>
+<h2>O que foi construído</h2><p>API REST organizada em camadas, com validação de dados, tratamento global de exceções, autenticação JWT com senhas protegidas por BCrypt, modelagem relacional no PostgreSQL, Dockerfile multi-stage e front-end em Next.js com login, cadastro, painel e seleção de serviço, data e horário.</p>
+<h2>Tecnologias</h2><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>Next.js</li><li>Docker</li></ul>
+<h2>Decisões e aprendizados</h2><p>Segredos fora do código, por variáveis de ambiente, e a separação clara entre controller, service e repository para o código continuar legível conforme cresce.</p>
+<p class="project-links"><a href="https://github.com/Hiag0laureano" target="_blank" rel="noopener">Código no GitHub</a></p>
+</main>
+<footer class="container"><p>© <span id="year"></span> Hiago Laureano — São Paulo, SP</p></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
